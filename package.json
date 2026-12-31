@@ -11,10 +11,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "0.43.3",
-    "astro": "7.5.2",
+    "@astrojs/starlight": "0.43.4",
+    "astro": "7.5.3",
     "astro-mermaid": "2.2.2",
-    "astrojs-atom": "4.0.123",
+    "astrojs-atom": "4.0.225",
     "mermaid": "12.4.1",
     "starlight-giscus": "1.2.0"
   },
